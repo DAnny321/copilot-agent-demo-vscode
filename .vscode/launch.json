@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "al",
+      "request": "launch",
+      "name": "BC: Local Sandbox",
+      "server": "http://localhost",
+      "serverInstance": "BC",
+      "authentication": "UserPassword",
+      "startupObjectType": "Page",
+      "startupObjectId": 22,
+      "breakOnError": "All",
+      "launchBrowser": true
+    }
+  ]
+}

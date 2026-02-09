@@ -1,0 +1,15 @@
+{
+  "id": "f2b9d9ad-3b2d-4f2f-9d45-2f5f6a1d4c1a",
+  "name": "Customization",
+  "publisher": "AGIC",
+  "version": "1.0.0.0",
+  "application": "26.0.0.0",
+  "platform": "26.0.0.0",
+  "runtime": "13.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ]
+}
